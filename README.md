@@ -4,18 +4,19 @@ HVAC controls engineer building open-source tools for smart buildings in **Pytho
 
 Founder of **Bens Software Solutions LLC** (Wisconsin, USA).
 
-![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue)
+![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
+
+**35** original public repositories · **336** stars across them
 
 ## My projects
 
 | Project | Stars | What it does |
 |---|---|---|
-| [open-fdd](https://github.com/bbartling/open-fdd) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
-| [niagara4-vibe-code-addict](https://github.com/bbartling/niagara4-vibe-code-addict) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Niagara 4 optimization blocks |
-| [py-bacnet-stacks-playground](https://github.com/bbartling/py-bacnet-stacks-playground) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | BACnet, IoT, and HVAC fault equation mini challenges in Python |
-| [pybog](https://github.com/bbartling/pybog) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Build validated Niagara kitControl wire sheets from Python, heading toward CDL (ASHRAE 231) compilation |
-| [hvac-optimal-start-math-playground](https://github.com/bbartling/hvac-optimal-start-math-playground) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Optimal-start math for HVAC, with Python learning material |
-| [ECAM-resurrected](https://github.com/bbartling/ECAM-resurrected) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Python port of the classic ECAM Excel add-in for energy charting and M&V |
+| [open-fdd](https://github.com/bbartling/open-fdd) | ⭐ 183 | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
+| [niagara4-vibe-code-addict](https://github.com/bbartling/niagara4-vibe-code-addict) | ⭐ 63 | Niagara 4 optimization blocks |
+| [py-bacnet-stacks-playground](https://github.com/bbartling/py-bacnet-stacks-playground) | ⭐ 20 | BACnet, IoT, and HVAC fault equation mini challenges in Python |
+| [hvac-optimal-start-math-playground](https://github.com/bbartling/hvac-optimal-start-math-playground) | ⭐ 5 | Optimal-start math for HVAC, with Python learning material |
+| [ECAM-resurrected](https://github.com/bbartling/ECAM-resurrected) | ⭐ 0 | Python port of the classic ECAM Excel add-in for energy charting and M&V |
 
 ## Normal Framework plugins
 
@@ -23,9 +24,9 @@ Apps I build for the [Normal Framework](https://github.com/normalframework) IoT 
 
 | Plugin | Stars | What it does |
 |---|---|---|
-| [nf-open-fdd](https://github.com/normalframework/nf-open-fdd) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Open-FDD fault detection as a Normal Framework plugin |
-| [nf-hvac-functional-test](https://github.com/normalframework/nf-hvac-functional-test) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Automated AHU functional testing, with an optional VAV max cooling airflow step |
-| [alfalfa-energyplus-worker](https://github.com/normalframework/alfalfa-energyplus-worker) | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | EnergyPlus co-simulation worker container |
+| [nf-open-fdd](https://github.com/normalframework/nf-open-fdd) | ⭐ 0 | Open-FDD fault detection as a Normal Framework plugin |
+| [nf-hvac-functional-test](https://github.com/normalframework/nf-hvac-functional-test) | ⭐ 0 | Automated AHU functional testing, with an optional VAV max cooling airflow step |
+| [alfalfa-energyplus-worker](https://github.com/normalframework/alfalfa-energyplus-worker) | ⭐ 0 | EnergyPlus co-simulation worker container for the Normal Framework [BOPTEST SDK](https://github.com/normalframework/boptest-sdk) |
 
 ## Control sequences as code (CDL)
 
@@ -33,9 +34,9 @@ One control sequence written in CDL (ASHRAE 231), compiled to different building
 
 | Project | Owner | Stars | What it does |
 |---|---|---|---|
-| [pybog](https://github.com/bbartling/pybog) | Me | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | CDL and Python to Niagara wire sheets |
-| [obc](https://github.com/normalframework/obc) | Normal Framework | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | OpenBuildingControls (CDL) to Normal Framework compiler |
-| [open-control-engine](https://github.com/jscott3201/open-control-engine) | Justin Scott | ![stars](https://img.shields.io/github/stars/=flat-square&label=%E2%98%85) | Deterministic Rust engine that runs CDL sequences |
+| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ 17 | Build validated Niagara kitControl wire sheets from Python, heading toward CDL compilation |
+| [obc](https://github.com/normalframework/obc) | Normal Framework | ⭐ 7 | OpenBuildingControls (CDL) to Normal Framework compiler |
+| [open-control-engine](https://github.com/jscott3201/open-control-engine) | Justin Scott | ⭐ 8 | Deterministic Rust engine that runs CDL sequences |
 
 ## Open-source contributions
 
@@ -52,8 +53,3 @@ One control sequence written in CDL (ASHRAE 231), compiled to different building
 ## Tools
 
 Python · Rust · SQL (DuckDB, TimescaleDB) · BACnet · Niagara 4 · Normal Framework · Docker
-
-## GitHub stats
-
-![Ben's GitHub stats](https://github-readme-stats.vercel.app/api?username=bbartling&show_icons=true&count_private=false&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bbartling&layout=compact&hide_border=true)

@@ -26,7 +26,7 @@ Apps I build for the [Normal Framework](https://github.com/normalframework) IoT 
 |---|---|---|
 | [nf-open-fdd](https://github.com/normalframework/nf-open-fdd) | ⭐ 0 | Open-FDD fault detection as a Normal Framework plugin |
 | [nf-hvac-functional-test](https://github.com/normalframework/nf-hvac-functional-test) | ⭐ 0 | Automated AHU functional testing, with an optional VAV max cooling airflow step |
-| [alfalfa-energyplus-worker](https://github.com/normalframework/alfalfa-energyplus-worker) | ⭐ 0 | EnergyPlus co-simulation worker container for the Normal Framework [BOPTEST SDK](https://github.com/normalframework/boptest-sdk) |
+| [boptest-sdk](https://github.com/normalframework/boptest-sdk) | ⭐ 0 | Run Normal Framework against BOPTEST building simulations, with EnergyPlus co-simulation through [alfalfa-energyplus-worker](https://github.com/normalframework/alfalfa-energyplus-worker) |
 
 ## Control sequences as code (CDL)
 

@@ -8,6 +8,16 @@ Founder of **Bens Software Solutions LLC** (Wisconsin, USA).
 
 **35** original public repositories · **336** stars across them
 
+## Background
+
+In the HVAC industry since 2008:
+
+- **Field controls:** building automation programming, commissioning, building startup, and controls service as a field technician
+- **Retro-commissioning:** point-to-point recommissioning of older control systems and functional testing of existing HVAC
+- **Today:** software development for building optimization and grid flexibility
+
+**Certifications:** Niagara AX and Niagara 4 (Cochrane Supply); formerly Certified Energy Manager (CEM) and Certified Measurement and Verification Professional (CMVP), Association of Energy Engineers
+
 ## My projects
 
 | Project | Stars | What it does |

@@ -2,9 +2,9 @@
 
 HVAC controls engineer building open-source tools for smart buildings in **Python** and **Rust**: fault detection, functional testing, BACnet, and control sequences as code.
 
-Founder of **Bens Software Solutions LLC** (Wisconsin, USA).
+Founder of **Bens Software Solutions LLC** (Wisconsin, USA) — available for freelancing and consulting.
 
-YouTube: [@TalkShopWithBen](https://www.youtube.com/@TalkShopWithBen)
+YouTube: [@TalkShopWithBen](https://www.youtube.com/@TalkShopWithBen) — BACnet stacks in Python and Rust, Normal Framework, vibe-coding your own dashboards, and HVAC troubleshooting.
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 

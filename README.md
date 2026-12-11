@@ -1,8 +1,10 @@
-﻿# Hi, I'm Ben Bartling 👋
+# Hi, I'm Ben Bartling 👋
 
 HVAC controls engineer building open-source tools for smart buildings in **Python** and **Rust**: fault detection, functional testing, BACnet, and control sequences as code.
 
 Founder of **Bens Software Solutions LLC** (Wisconsin, USA).
+
+YouTube: [@TalkShopWithBen](https://www.youtube.com/@TalkShopWithBen)
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
@@ -27,6 +29,7 @@ In the HVAC industry since 2008:
 | [py-bacnet-stacks-playground](https://github.com/bbartling/py-bacnet-stacks-playground) | ⭐ 20 | BACnet, IoT, and HVAC fault equation mini challenges in Python |
 | [hvac-optimal-start-math-playground](https://github.com/bbartling/hvac-optimal-start-math-playground) | ⭐ 5 | Optimal-start math for HVAC, with Python learning material |
 | [ECAM-resurrected](https://github.com/bbartling/ECAM-resurrected) | ⭐ 0 | Python port of the classic ECAM Excel add-in for energy charting and M&V |
+| [demystifying-modelica-boptest-cdl](https://github.com/bbartling/demystifying-modelica-boptest-cdl) | ⭐ 0 | Hands-on EnergyPlus, OpenStudio, SciPy, Modelica, BOPTEST, and ASHRAE CDL tutorials ([YouTube series](https://youtu.be/x9L6it51Tdg)) |
 
 ## Normal Framework plugins
 

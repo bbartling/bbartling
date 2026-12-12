@@ -6,6 +6,8 @@ Founder of **Bens Software Solutions LLC** (Wisconsin, USA) — available for fr
 
 YouTube: [@TalkShopWithBen](https://www.youtube.com/@TalkShopWithBen) — BACnet stacks in Python and Rust, Normal Framework, vibe-coding your own dashboards, and HVAC troubleshooting.
 
+Discord: [Join the Open-FDD & Smart Buildings Discord](https://discord.gg/qjT3w9y3pu) — started for Open-FDD, with channels across smart buildings and HVAC controls for technical folks asking and answering real technical questions. No salespeople or IoT/recruiter bots looking for work — technical collaboration only.
+
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
 **35** original public repositories · **336** stars across them

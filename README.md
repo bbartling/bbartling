@@ -10,7 +10,7 @@ Discord: [Join the Open-FDD & Smart Buildings Discord](https://discord.gg/qjT3w9
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
-**36** original public repositories · **347** stars across them
+**<!-- repos:count -->36<!-- /repos -->** original public repositories · **<!-- stars:total -->347<!-- /stars -->** stars across them
 
 ## Background
 
@@ -26,10 +26,10 @@ In the HVAC industry since 2008:
 
 | Project | Stars | What it does |
 |---|---|---|
-| [open-fdd](https://github.com/bbartling/open-fdd) | ⭐ 188 | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
-| [niagara4-vibe-code-addict](https://github.com/bbartling/niagara4-vibe-code-addict) | ⭐ 63 | Niagara 4 optimization blocks |
-| [py-bacnet-stacks-playground](https://github.com/bbartling/py-bacnet-stacks-playground) | ⭐ 20 | BACnet, IoT, and HVAC fault equation mini challenges in Python |
-| [hvac-optimal-start-math-playground](https://github.com/bbartling/hvac-optimal-start-math-playground) | ⭐ 6 | Optimal-start math for HVAC, with Python learning material |
+| [open-fdd](https://github.com/bbartling/open-fdd) | ⭐ <!-- stars:bbartling/open-fdd -->188<!-- /stars --> | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
+| [niagara4-vibe-code-addict](https://github.com/bbartling/niagara4-vibe-code-addict) | ⭐ <!-- stars:bbartling/niagara4-vibe-code-addict -->63<!-- /stars --> | Niagara 4 optimization blocks |
+| [py-bacnet-stacks-playground](https://github.com/bbartling/py-bacnet-stacks-playground) | ⭐ <!-- stars:bbartling/py-bacnet-stacks-playground -->20<!-- /stars --> | BACnet, IoT, and HVAC fault equation mini challenges in Python |
+| [hvac-optimal-start-math-playground](https://github.com/bbartling/hvac-optimal-start-math-playground) | ⭐ <!-- stars:bbartling/hvac-optimal-start-math-playground -->6<!-- /stars --> | Optimal-start math for HVAC, with Python learning material |
 
 ## Normal Framework plugins
 
@@ -37,9 +37,9 @@ Apps I build for the [Normal Framework](https://github.com/normalframework) IoT 
 
 | Plugin | Stars | What it does |
 |---|---|---|
-| [nf-open-fdd](https://github.com/normalframework/nf-open-fdd) | ⭐ 1 | Open-FDD fault detection as a Normal Framework plugin |
-| [nf-hvac-functional-test](https://github.com/normalframework/nf-hvac-functional-test) | ⭐ 1 | Automated AHU functional testing, with an optional VAV max cooling airflow step |
-| [boptest-sdk](https://github.com/normalframework/boptest-sdk) | ⭐ 1 | Run Normal Framework against BOPTEST building simulations, with EnergyPlus co-simulation through [alfalfa-energyplus-worker](https://github.com/normalframework/alfalfa-energyplus-worker) |
+| [nf-open-fdd](https://github.com/normalframework/nf-open-fdd) | ⭐ <!-- stars:normalframework/nf-open-fdd -->1<!-- /stars --> | Open-FDD fault detection as a Normal Framework plugin |
+| [nf-hvac-functional-test](https://github.com/normalframework/nf-hvac-functional-test) | ⭐ <!-- stars:normalframework/nf-hvac-functional-test -->1<!-- /stars --> | Automated AHU functional testing, with an optional VAV max cooling airflow step |
+| [boptest-sdk](https://github.com/normalframework/boptest-sdk) | ⭐ <!-- stars:normalframework/boptest-sdk -->1<!-- /stars --> | Run Normal Framework against BOPTEST building simulations, with EnergyPlus co-simulation through [alfalfa-energyplus-worker](https://github.com/normalframework/alfalfa-energyplus-worker) |
 
 ## Control sequences as code (CDL)
 
@@ -47,10 +47,10 @@ One control sequence written in CDL (ASHRAE 231), compiled to different building
 
 | Project | Owner | Stars | What it does |
 |---|---|---|---|
-| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ 21 | Build validated Niagara kitControl wire sheets from Python, heading toward CDL compilation |
-| [obc](https://github.com/normalframework/obc) | Normal Framework | ⭐ 8 | OpenBuildingControls (CDL) to Normal Framework compiler |
-| [open-control-engine](https://github.com/jscott3201/open-control-engine) | Justin Scott | ⭐ 9 | Deterministic Rust engine that runs CDL sequences |
-| [demystifying-modelica-boptest-cdl](https://github.com/bbartling/demystifying-modelica-boptest-cdl) | Me | ⭐ 1 | Hands-on course on Modelica, BOPTEST, and ASHRAE 231P CDL: write CDL blocks, export them as FMUs, co-simulate with EnergyPlus, and translate the same logic to Niagara and Normal Framework ([YouTube series](https://youtu.be/x9L6it51Tdg)) |
+| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ <!-- stars:bbartling/pybog -->21<!-- /stars --> | Build validated Niagara kitControl wire sheets from Python, heading toward CDL compilation |
+| [obc](https://github.com/normalframework/obc) | Normal Framework | ⭐ <!-- stars:normalframework/obc -->8<!-- /stars --> | OpenBuildingControls (CDL) to Normal Framework compiler |
+| [open-control-engine](https://github.com/jscott3201/open-control-engine) | Justin Scott | ⭐ <!-- stars:jscott3201/open-control-engine -->9<!-- /stars --> | Deterministic Rust engine that runs CDL sequences |
+| [demystifying-modelica-boptest-cdl](https://github.com/bbartling/demystifying-modelica-boptest-cdl) | Me | ⭐ <!-- stars:bbartling/demystifying-modelica-boptest-cdl -->1<!-- /stars --> | Hands-on course on Modelica, BOPTEST, and ASHRAE 231P CDL: write CDL blocks, export them as FMUs, co-simulate with EnergyPlus, and translate the same logic to Niagara and Normal Framework ([YouTube series](https://youtu.be/x9L6it51Tdg)) |
 
 ## Open-source contributions
 

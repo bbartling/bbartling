@@ -10,7 +10,7 @@ Discord: [Join the Open-FDD & Smart Buildings Discord](https://discord.gg/qjT3w9
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
-**<!-- repos:count -->36<!-- /repos -->** original public repositories · **<!-- stars:total -->347<!-- /stars -->** stars across them
+**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->347<!-- /stars -->** stars across them
 
 ## Background
 

@@ -10,7 +10,7 @@ Discord: [Join the Open-FDD & Smart Buildings Discord](https://discord.gg/qjT3w9
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
-**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->347<!-- /stars -->** stars across them
+**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->348<!-- /stars -->** stars across them
 
 ## Background
 
@@ -47,7 +47,7 @@ One control sequence written in CDL (ASHRAE 231), compiled to different building
 
 | Project | Owner | Stars | What it does |
 |---|---|---|---|
-| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ <!-- stars:bbartling/pybog -->21<!-- /stars --> | Build validated Niagara kitControl wire sheets from Python, heading toward CDL compilation |
+| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ <!-- stars:bbartling/pybog -->22<!-- /stars --> | Build validated Niagara kitControl wire sheets from Python, heading toward CDL compilation |
 | [obc](https://github.com/normalframework/obc) | Normal Framework | ⭐ <!-- stars:normalframework/obc -->8<!-- /stars --> | OpenBuildingControls (CDL) to Normal Framework compiler |
 | [open-control-engine](https://github.com/jscott3201/open-control-engine) | Justin Scott | ⭐ <!-- stars:jscott3201/open-control-engine -->9<!-- /stars --> | Deterministic Rust engine that runs CDL sequences |
 | [demystifying-modelica-boptest-cdl](https://github.com/bbartling/demystifying-modelica-boptest-cdl) | Me | ⭐ <!-- stars:bbartling/demystifying-modelica-boptest-cdl -->1<!-- /stars --> | Hands-on course on Modelica, BOPTEST, and ASHRAE 231P CDL: write CDL blocks, export them as FMUs, co-simulate with EnergyPlus, and translate the same logic to Niagara and Normal Framework ([YouTube series](https://youtu.be/x9L6it51Tdg)) |

@@ -57,6 +57,11 @@ One control sequence written in CDL (ASHRAE 231), compiled to different building
 - **[BACpypes3](https://github.com/JoelBender/BACpypes3)** by Joel Bender: BACnet-to-RDF (semantic model) work, including fixes to RDF encoding of bit strings, arrays, and values ([#181](https://github.com/JoelBender/BACpypes3/pull/181), [#183](https://github.com/JoelBender/BACpypes3/pull/183)), typing every object node in the device graph ([#193](https://github.com/JoelBender/BACpypes3/pull/193)), optional network and router modeling ([#194](https://github.com/JoelBender/BACpypes3/pull/194), open), plus 223P scanning and mini device samples.
 - Projects by others I fork and build on: [rusty-bacnet](https://github.com/jscott3201/rusty-bacnet) and [rusty-haystack](https://github.com/jscott3201/rusty-haystack) by Justin Scott, [bacnet-stack](https://github.com/bacnet-stack/bacnet-stack), and the [DIEF_BTS](https://github.com/cruiseresearchgroup/DIEF_BTS) building time-series dataset.
 
+## Field guides & study notes
+
+- [Certified Energy Manager (CEM) — Sample 26-Week Study Guide](https://gist.github.com/bbartling/73f280afa85f7c5d9fc98088e1014088) — Calculation-first 26-week AEE CEM/EMIT prep roadmap with 112 core equations, HVAC control-volume balance drills, and worked answers.
+- [BACpypes3 Shell Field Troubleshooting Cheat Sheet](https://gist.github.com/bbartling/bb08c2f81fa4e6189d608fac1f7fef73) — Beginner-friendly BACnet/IP troubleshooting from Linux using BACpypes3 directly on a BAS network to verify devices, routers, BBMDs, and points.
+
 ## Focus areas
 
 - HVAC fault detection, retro-commissioning, and functional testing

@@ -10,7 +10,7 @@ Discord: [Join the Open-FDD & Smart Buildings Discord](https://discord.gg/qjT3w9
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
-**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->356<!-- /stars -->** stars across them
+**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->358<!-- /stars -->** stars across them
 
 ## Background
 
@@ -26,8 +26,8 @@ In the HVAC industry since 2008:
 
 | Project | Stars | What it does |
 |---|---|---|
-| [open-fdd](https://github.com/bbartling/open-fdd) | ⭐ <!-- stars:bbartling/open-fdd -->191<!-- /stars --> | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
-| [niagara4-vibe-code-addict](https://github.com/bbartling/niagara4-vibe-code-addict) | ⭐ <!-- stars:bbartling/niagara4-vibe-code-addict -->64<!-- /stars --> | Niagara 4 optimization blocks |
+| [open-fdd](https://github.com/bbartling/open-fdd) | ⭐ <!-- stars:bbartling/open-fdd -->192<!-- /stars --> | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
+| [niagara4-vibe-code-addict](https://github.com/bbartling/niagara4-vibe-code-addict) | ⭐ <!-- stars:bbartling/niagara4-vibe-code-addict -->65<!-- /stars --> | Niagara 4 optimization blocks |
 | [py-bacnet-stacks-playground](https://github.com/bbartling/py-bacnet-stacks-playground) | ⭐ <!-- stars:bbartling/py-bacnet-stacks-playground -->21<!-- /stars --> | BACnet, IoT, and HVAC fault equation mini challenges in Python |
 | [hvac-optimal-start-math-playground](https://github.com/bbartling/hvac-optimal-start-math-playground) | ⭐ <!-- stars:bbartling/hvac-optimal-start-math-playground -->7<!-- /stars --> | Optimal-start math for HVAC, with Python learning material |
 

@@ -8,6 +8,8 @@ YouTube: [@TalkShopWithBen](https://www.youtube.com/@TalkShopWithBen) — BACnet
 
 Discord: [Join the Open-FDD & Smart Buildings Discord](https://discord.gg/qjT3w9y3pu) — started for Open-FDD, with channels across smart buildings and HVAC controls for technical folks asking and answering real technical questions. No salespeople or IoT/recruiter bots looking for work — technical collaboration only.
 
+Contact: **ben [at] benssoftwaresolutions.com** · Bens Software Solutions LLC, Wisconsin, USA
+
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
 **<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->358<!-- /stars -->** stars across them
@@ -47,7 +49,7 @@ One control sequence written in CDL (ASHRAE 231), compiled to different building
 
 | Project | Owner | Stars | What it does |
 |---|---|---|---|
-| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ <!-- stars:bbartling/pybog -->22<!-- /stars --> | Build validated Niagara kitControl wire sheets from Python, heading toward CDL compilation |
+| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ <!-- stars:bbartling/pybog -->22<!-- /stars --> | Compile ASHRAE CDL sequences written in Modelica into validated Niagara kitControl wire sheets |
 | [obc](https://github.com/normalframework/obc) | Normal Framework | ⭐ <!-- stars:normalframework/obc -->8<!-- /stars --> | OpenBuildingControls (CDL) to Normal Framework compiler |
 | [open-control-engine](https://github.com/jscott3201/open-control-engine) | Justin Scott | ⭐ <!-- stars:jscott3201/open-control-engine -->9<!-- /stars --> | Deterministic Rust engine that runs CDL sequences |
 | [open-building-twin](https://github.com/bbartling/open-building-twin) | Me | ⭐ <!-- stars:bbartling/open-building-twin -->2<!-- /stars --> | EnergyPlus digital twin for physics-based fault detection: compare what a building should do with what it measures, with a React viewer, external controllers and IoT adapters over HTTP (started as the Modelica, BOPTEST and CDL [YouTube series](https://youtu.be/x9L6it51Tdg)) |

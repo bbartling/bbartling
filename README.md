@@ -12,7 +12,7 @@ Contact: **ben [at] benssoftwaresolutions.com** · Bens Software Solutions LLC, 
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
-**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->358<!-- /stars -->** stars across them
+**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->361<!-- /stars -->** stars across them
 
 ## Background
 
@@ -28,7 +28,7 @@ In the HVAC industry since 2008:
 
 | Project | Stars | What it does |
 |---|---|---|
-| [open-fdd](https://github.com/bbartling/open-fdd) | ⭐ <!-- stars:bbartling/open-fdd -->192<!-- /stars --> | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
+| [open-fdd](https://github.com/bbartling/open-fdd) | ⭐ <!-- stars:bbartling/open-fdd -->193<!-- /stars --> | Fault detection and diagnostics (FDD) for HVAC data, with rules and analytics driven by ASHRAE 223P |
 | [niagara4-vibe-code-addict](https://github.com/bbartling/niagara4-vibe-code-addict) | ⭐ <!-- stars:bbartling/niagara4-vibe-code-addict -->65<!-- /stars --> | Niagara 4 optimization blocks |
 | [py-bacnet-stacks-playground](https://github.com/bbartling/py-bacnet-stacks-playground) | ⭐ <!-- stars:bbartling/py-bacnet-stacks-playground -->21<!-- /stars --> | BACnet, IoT, and HVAC fault equation mini challenges in Python |
 | [hvac-optimal-start-math-playground](https://github.com/bbartling/hvac-optimal-start-math-playground) | ⭐ <!-- stars:bbartling/hvac-optimal-start-math-playground -->7<!-- /stars --> | Optimal-start math for HVAC, with Python learning material |
@@ -49,10 +49,10 @@ One control sequence written in CDL (ASHRAE 231), compiled to different building
 
 | Project | Owner | Stars | What it does |
 |---|---|---|---|
-| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ <!-- stars:bbartling/pybog -->22<!-- /stars --> | Compile ASHRAE CDL sequences written in Modelica into validated Niagara kitControl wire sheets · [AI CDL benchmark](https://github.com/bbartling/pybog/blob/develop/research/ai-modelica-bench/results/REPORT.md) |
+| [pybog](https://github.com/bbartling/pybog) | Me | ⭐ <!-- stars:bbartling/pybog -->23<!-- /stars --> | Compile ASHRAE CDL sequences written in Modelica into validated Niagara kitControl wire sheets · [AI CDL benchmark](https://github.com/bbartling/pybog/blob/develop/research/ai-modelica-bench/results/REPORT.md) |
 | [obc](https://github.com/normalframework/obc) | Normal Framework | ⭐ <!-- stars:normalframework/obc -->8<!-- /stars --> | OpenBuildingControls (CDL) to Normal Framework compiler |
 | [open-control-engine](https://github.com/jscott3201/open-control-engine) | Justin Scott | ⭐ <!-- stars:jscott3201/open-control-engine -->9<!-- /stars --> | Deterministic Rust engine that runs CDL sequences |
-| [open-building-twin](https://github.com/bbartling/open-building-twin) | Me | ⭐ <!-- stars:bbartling/open-building-twin -->2<!-- /stars --> | EnergyPlus digital twin for physics-based fault detection: compare what a building should do with what it measures, with a React viewer, external controllers and IoT adapters over HTTP (started as the Modelica, BOPTEST and CDL [YouTube series](https://youtu.be/x9L6it51Tdg)) |
+| [open-building-twin](https://github.com/bbartling/open-building-twin) | Me | ⭐ <!-- stars:bbartling/open-building-twin -->3<!-- /stars --> | EnergyPlus digital twin for physics-based fault detection: compare what a building should do with what it measures, with a React viewer, external controllers and IoT adapters over HTTP (started as the Modelica, BOPTEST and CDL [YouTube series](https://youtu.be/x9L6it51Tdg)) |
 
 ## Open-source contributions
 

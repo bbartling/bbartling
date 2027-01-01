@@ -12,7 +12,7 @@ Contact: **ben [at] benssoftwaresolutions.com** · Bens Software Solutions LLC, 
 
 ![Profile views](https://komarev.com/ghpvc/?username=bbartling&style=flat-square&color=blue&label=Profile+views)
 
-**<!-- repos:count -->37<!-- /repos -->** original public repositories · **<!-- stars:total -->361<!-- /stars -->** stars across them
+**<!-- repos:count -->28<!-- /repos -->** original public repositories · **<!-- stars:total -->354<!-- /stars -->** stars across them
 
 ## Background
 
